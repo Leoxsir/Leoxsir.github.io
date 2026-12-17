@@ -26,7 +26,7 @@
 <a href="mailto:lx1124514589@gmail.com"><svg><use href="#mail"/></svg>lx1124514589@gmail.com</a>
 <a href="https://github.com/Leoxsir"><svg><use href="#git"/></svg>github.com/Leoxsir</a>
 </address>
-<nav><a href="#about" data-en="About me">个人简介</a><a href="#skills" data-en="Skills">专业能力</a><a href="#projects" data-en="Projects">项目经历</a></nav></aside>
+<nav><a href="#about" data-en="About me">个人简介</a><a href="#skills" data-en="Skills">专业能力</a><a href="#projects" data-en="Things I’ve built">我做过的东西</a></nav></aside>
 <div class="content"><button id="lang" data-en="中文" aria-label="Switch language">English</button>
 <section id="about"><h2 data-en="About me">个人简介</h2>
 <p data-en="I’m Xiang Li (Leo), an embedded full-stack engineer focused on AI hardware, robotics and medical devices. I work across circuit design, firmware, signal processing, mobile apps and cloud services. I’ve taken a connected device from engineering prototype to pilot production.">我是李翔（Leo），嵌入式全栈工程师，关注 AI 智能硬件、机器人和医疗器械。我从电路设计和固件开发做起，也负责信号处理、移动应用和云端服务，独立推进过智能设备从工程样机到小批量试产。</p><p data-en="In an industrial monitoring project, I reduced leak localization error from 10 cm to 3 cm. My current personal project is a robotic head that uses six servos to turn, track faces and move its mouth in sync with speech.">在工业泄漏监测项目中，我把泄漏定位误差从 10 厘米降到 3 厘米。最近我在独立开发机器人头部控制系统，用 6 路舵机实现人脸跟随、眼球运动和语音口型同步。</p></section>
@@ -37,15 +37,40 @@
 <dt data-en="Signal processing">信号处理</dt><dd data-en="Pressure and EMG sensing, synchronous FPGA sampling, wavelet denoising and TDOA localization">压力与肌电信号采集、FPGA 多通道同步采样、小波去噪与 TDOA 定位</dd>
 <dt data-en="Connectivity">通信与应用</dt><dd data-en="BLE, CAN, RS-485, MQTT, Qt, Python, Flutter and WeChat Mini Programs">BLE、CAN、RS-485、MQTT，Qt、Python、Flutter 与微信小程序开发</dd>
 <dt data-en="Delivery">部署与验证</dt><dd data-en="Docker, Nginx, OTA updates, EMC testing and remediation, engineering validation and pilot production">Docker、Nginx、OTA 升级、EMC 测试整改、工程样机验证与小批量试产</dd></dl></section>
-<section id="projects"><h2 data-en="Projects">项目经历</h2>
-<article><div class="line"><h3><span data-en="AI interaction and motion control for a robotic head">机器人头部 AI 交互与运动控制</span></h3><small data-en="2026.05–Present">2026.05–至今</small></div><p data-en="Personal project. I built a platform on RDK S100 and ROS 2 Humble that tracks faces with head and eye movements. I integrated streaming speech recognition, an LLM and speech synthesis with interruption handling and lip sync. Six servos drive the neck, eyes and mouth.">个人研发。基于 RDK S100 和 ROS 2 Humble 搭建控制平台，让机器人跟随人脸转头和移动双眼。接入流式语音识别、大模型与语音合成，支持对话打断和口型联动，用 6 路舵机控制颈部、双眼和嘴部。</p></article>
-<article><div class="line"><h3><span data-en="XVIBE real-time device synchronization">XVIBE 双设备实时联动与智能控制平台</span></h3><small data-en="2026.08–2026.10">2026.08–2026.10</small></div><p data-en="I developed the hardware, dual-chip firmware, Flutter app and cloud services. I mapped IMU readings to motor travel and speed using Hall feedback for closed-loop control. After EMC testing and fixes, I took the product from EVT to PVT pilot production.">独立完成硬件、双芯片固件、Flutter 应用和云端服务开发。将 IMU 数据映射为电机行程和速度，用霍尔反馈做闭环控制。完成 EMC 测试整改，推动产品从 EVT 工程验证进入 PVT 小批量试产。</p></article>
-<article><div class="line"><h3><span data-en="ESP32 Agent and EDA automation">ESP32 Agent 辅助研发与 EDA 自动化</span> <a href="https://github.com/Leoxsir/ESP32-Agent">GitHub ↗</a></h3><small data-en="2026.07–Present">2026.07–至今</small></div><p data-en="I organized chip documentation, pin constraints, code and debug logs for agent retrieval. I completed a V1.0 workflow prototype and eight local tests and designed an integration plan for EasyEDA and KiCad.">将芯片资料、引脚约束、代码和调试日志组织成 Agent 可检索的工程资料。完成 V1.0 工作流原型和 8 项本地测试，规划嘉立创 EDA 与 KiCad 的工具接入方案。</p></article>
-<article><div class="line"><h3><span data-en="AI-assisted pelvic floor assessment and training">盆底肌 AI 评估与训练系统</span></h3><small data-en="2025.10–2026.03">2025.10–2026.03</small></div><p data-en="I synchronized pressure, surface EMG and motion data on an ESP32-S3, developed calibration, denoising and feature extraction algorithms, and designed a BLE protocol. I verified connectivity and data reception with a Python test tool during EVT.">基于 ESP32-S3 同步采集压力、表面肌电和运动数据，开发信号校准、去噪与特征提取算法。制定 BLE 通信协议，开发 Python 测试工具，完成样机连接与数据接收验证。项目处于 EVT 阶段。</p></article>
-<article><div class="line"><h3><span data-en="OEM automotive CAN logging and telemetry">车载前装 CAN 数据记录与遥测平台</span></h3><small data-en="2026.08–2026.10">2026.08–2026.10</small></div><p data-en="I designed dual CAN FD acquisition, supply protection and power-loss storage around the NXP S32K344 and FS26. Deliverables included the Rev.B hardware specification, parts list and EVT plan.">基于 NXP S32K344 和 FS26 设计双路 CAN FD 采集、电源保护与掉电存储方案。完成 Rev.B 硬件设计规范、器件清单与 EVT 验证计划。</p></article>
-<article><div class="line"><h3><span data-en="Aftermarket T-BOX telemetry terminal">车载后装 T-BOX 与多链路遥测终端</span></h3><small data-en="2025.07–2025.10">2025.07–2025.10</small></div><p data-en="I integrated CAN acquisition, 4G and cloud telemetry on a CH32V203 and Air8000A platform. I designed storage fault isolation to keep acquisition and reporting running when the memory card fails.">采用 CH32V203 与 Air8000A 双处理器架构，联调 CAN 采集、4G 通信和云端遥测。设计存储故障隔离机制，让存储卡异常时设备仍能采集和上报数据。</p></article>
-<article><div class="line"><h3><span data-en="Leak monitoring for PTFE-lined storage tanks">大型金属储罐四氟内衬泄漏监测</span></h3><small data-en="2024.11–2025.06">2024.11–2025.06</small></div><p data-en="I led the design of an eight-channel Artix-7 acquisition system and Qt desktop application. Filtering improved signal-to-noise ratio by 15 dB, FPGA acceleration reduced CPU load by 30%, and sound-speed calibration cut TDOA error from 10 cm to 3 cm.">作为项目负责人，设计基于 Artix-7 的 8 通道同步采集系统和 Qt 上位机。小波去噪与数字滤波使信噪比提升 15 dB，FPGA 加速使 CPU 负载降低 30%，声速校准将 TDOA 定位误差从 10 cm 降至 3 cm。</p></article>
-<article><div class="line"><h3><span data-en="IoT tank leak monitoring">物联网罐体泄漏智能监测系统</span></h3><small data-en="2024.07–2024.11">2024.07–2024.11</small></div><p data-en="I designed the acquisition circuit, four-layer PCB and STM32 FreeRTOS firmware, integrated 4G and RS-485, and built a WeChat Mini Program for location and trend views. The system handled over 20,000 messages a day with alert response under one second.">负责采集电路、四层 PCB 与 STM32 FreeRTOS 固件设计，通过 4G 和 RS-485 接入现场设备及云平台。开发微信小程序展示位置和趋势，系统日均处理超过 2 万条消息，报警推送响应低于 1 秒。</p></article></section>
+<section id="projects"><h2 data-en="Things I’ve built">我做过的东西</h2>
+<article>
+<h3><span data-en="Can I interrupt a robot?">和机器人聊天，能不能插个嘴？</span></h3>
+<p data-en="I’m building a robotic head that turns to follow a face. One detail I’ve been working on is what happens when someone cuts in mid-sentence. I have to stop the mouth movement and clear the audio queue so the rest of the old reply doesn’t spill into the next conversation turn.">我在给机器人做一套能跟着人脸转头、移动双眼的控制系统。聊起天来，还有个细节特别有意思。人一插话，机器人就得停下嘴部动作，清掉排队等着播放的语音。否则，上一句没说完的话就会跑到下一轮对话里。</p>
+</article>
+<article>
+<h3><span data-en="An ESP32 assistant for my workbench">给自己做了个 ESP32 小助手</span> <a href="https://github.com/Leoxsir/ESP32-Agent">GitHub ↗</a></h3>
+<p data-en="Every new sensor sends me back and forth between the ESP32 datasheet, pin tables and code. I built a tool that looks through those alongside my debug logs and helps check the wiring. When two signals need the same pin, I make the call.">给 ESP32 接一颗新传感器，我总要在芯片手册、引脚表和代码之间来回翻。于是我把这些资料和调试日志放到一起，做了个能帮我查资料、核对接线的助手。碰到需要拍板的地方，比如两路信号抢同一个引脚，就停下来让我选。</p>
+</article>
+<article>
+<h3><span data-en="Listening for a leak in a storage tank">听声音，找出储罐哪里漏了</span></h3>
+<p data-en="The sound of a leak reaches each sensor at a slightly different time. I recorded eight channels simultaneously with an FPGA, filtered out the background noise and used those tiny timing differences to locate the leak. Calibrating the speed of sound brought the error down from 10 cm to 3 cm.">同一次泄漏发出的声音，传到不同传感器的时间会差一点点。我用 FPGA 同时记录 8 路信号，滤掉现场噪声，再用这点时间差反推泄漏位置。把声速校准后，定位误差从 10 厘米降到了 3 厘米。</p>
+</article>
+<article>
+<h3><span data-en="Getting two devices to move together">让两台设备跟着彼此动</span></h3>
+<p data-en="For XVIBE, I wanted one device to mirror both the distance and speed of the other’s movement. I translated motion sensor readings into motor travel and speed, then used a Hall sensor to check where the motor actually ended up.">做 XVIBE 时，我想让两台设备的动作幅度和速度都能对得上。我用惯性传感器测出动作的幅度和速度，换算成另一端电机的行程和转速，再用霍尔传感器检查它实际走到了哪儿。</p>
+</article>
+<article>
+<h3><span data-en="What can a pressure trace tell us?">一条压力曲线，能看出多少东西？</span></h3>
+<p data-en="On a pelvic floor training device, a pressure change could come from a muscle contraction or simply a shift in posture. I used an ESP32-S3 to align pressure, muscle activity and motion readings so I could spot possible movement artifacts. The prototype is still in testing.">做盆底肌训练设备时，我发现压力读数变了，可能是肌肉收缩，也可能只是身体动了一下。我用 ESP32-S3 把压力、肌电和动作数据按时间对齐，放在一起看，判断哪些变化可能来自运动干扰。样机还在验证中。</p>
+</article>
+<article>
+<h3><span data-en="What if the memory card is missing?">拔掉存储卡，车上的盒子还能工作吗？</span></h3>
+<p data-en="While debugging a vehicle T-BOX, I ran into memory cards that sometimes failed to initialize. I separated local storage from reporting so the box could keep reading CAN data and sending it over 4G even with no card installed.">调试车载 T-BOX 时，存储卡有时初始化失败。我把本地存储和数据上报分开处理，这样即使卡没插好，盒子也能继续从车上读 CAN 数据，通过 4G 发回来。</p>
+</article>
+<article>
+<h3><span data-en="Saving the last few messages before power cuts out">突然断电，最后几条数据怎么办？</span></h3>
+<p data-en="For another vehicle recorder, I started with a power cut while two CAN buses were still feeding it data. I designed in a backup battery and power monitoring to give the recorder time to save the last messages. Power-loss testing is on the prototype checklist.">设计另一款车载记录仪时，我先想的是断电那一刻。两路 CAN 总线还在送数据，车上的电源却可能突然断开。我在方案里加了备用电池和电源监测，给记录仪留出保存数据的时间，也把掉电测试列进了样机验证清单。</p>
+</article>
+<article>
+<h3><span data-en="Tank alerts on a phone">把储罐的报警送到手机上</span></h3>
+<p data-en="With several tanks on site, the first question after an alert is which one needs attention. I built a WeChat Mini Program that shows location and past readings together. The system handled over 20,000 messages a day and responded to alarms in under a second.">现场有好几个储罐，收到报警后，最先想知道的是哪个罐出了问题。我做了个微信小程序，把位置和历史曲线放在一起。设备每天发来两万多条消息，报警推送的响应时间不到一秒。</p>
+</article>
+</section>
 <footer>© 2026 李翔 Leo <a href="#home" data-en="Back to top ↑">回到顶部 ↑</a></footer></div></main>
 <script src="site.js"></script>
 </body></html>
