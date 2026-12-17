@@ -1,6 +1,6 @@
-# VPX 采集架构
+# VPX 256-Channel Data Acquisition · VPX 采集架构
 
-**架构设计** · [主页故事](https://leoxsir.github.io/#04-vpx) · [所有项目](../)
+**架构设计** · [主页故事](https://leoxsir.github.io/#04-vpx) · [所有项目](https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects)
 
 ## 把 256 路信号分给四张板
 

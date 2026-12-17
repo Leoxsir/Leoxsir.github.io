@@ -1,6 +1,6 @@
-# ESP32 陪伴机器人
+# ESP32 Companion Robot · ESP32 陪伴机器人
 
-**双端工程** · [主页故事](https://leoxsir.github.io/#11-companion) · [所有项目](../)
+**双端工程** · [主页故事](https://leoxsir.github.io/#11-companion) · [所有项目](https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects)
 
 ## 喊一声之后，机器人在忙什么？
 

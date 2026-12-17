@@ -1,6 +1,6 @@
-# ESP32-P4 双网口与 CAN
+# ESP32-P4 Ethernet and CAN · ESP32-P4 双网口与 CAN
 
-**首板调试** · [主页故事](https://leoxsir.github.io/#08-p4) · [所有项目](../)
+**首板调试** · [主页故事](https://leoxsir.github.io/#08-p4) · [所有项目](https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects)
 
 ## 两个网口都亮了，数据去哪了？
 

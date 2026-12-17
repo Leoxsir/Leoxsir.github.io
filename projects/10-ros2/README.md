@@ -1,10 +1,10 @@
-# 灵泽前台机器人 ROS 2 接口
+# Robot Head ROS 2 · 机器人头 ROS 2
 
-**接口文档** · [主页故事](https://leoxsir.github.io/#10-ros2) · [所有项目](../)
+**接口文档** · [主页故事](https://leoxsir.github.io/#10-ros2) · [所有项目](https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects)
 
-## 前台机器人要怎么接进别人的系统？
+## 怎么让应用和机器人头说上话？
 
-做灵泽的二次开发文档时，我换了个角度看机器人。假如我只想知道它现在在做什么，该订阅哪个话题？想让它做件事，又该调用哪个服务？我按这些问题整理了节点和接口。
+整理机器人头的 ROS 2 接口时，我先从应用开发者的角度想了两个问题。假如我只想知道它现在在做什么，该订阅哪个话题？想让它做件事，又该调用哪个服务？我按这些问题整理了节点和接口。
 
 ## 设计
 
@@ -20,6 +20,6 @@ RDK S100、TogetheROS.Bot 和 ROS 2 Humble 构成运行环境。Python 节点采
 
 ---
 
-**How does another app talk to a reception robot?**
+**How does an app talk to a robotic head?**
 
-I wrote the Lingze integration notes around two questions. Which topic tells me what the robot is doing? Which service do I call to request an action? That became a guide to the nodes and their responsibilities.
+I organized the robot head’s ROS 2 integration guide around two questions. Which topic tells me what the robot is doing? Which service do I call to request an action? That became a guide to the nodes and their responsibilities.

@@ -1,6 +1,6 @@
-# LoRa 网关
+# LoRa Gateway · LoRa 网关
 
-**硬件审查** · [主页故事](https://leoxsir.github.io/#14-lora) · [所有项目](../)
+**硬件审查** · [主页故事](https://leoxsir.github.io/#14-lora) · [所有项目](https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects)
 
 ## 给 LoRa 网关上 110 个器件找出处
 

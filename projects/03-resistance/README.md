@@ -1,6 +1,6 @@
-# 六路电阻采集
+# ESP32-S3 Resistance Meter · 六路电阻采集
 
-**已打板焊接，待校准** · [主页故事](https://leoxsir.github.io/#03-resistance) · [所有项目](../)
+**已打板焊接，待校准** · [主页故事](https://leoxsir.github.io/#03-resistance) · [所有项目](https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects)
 
 ## 六路电阻，怎么让它们读得一样准？
 

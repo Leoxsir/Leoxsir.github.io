@@ -1,6 +1,6 @@
-# 安卓三模对讲终端
+# Android Tri-Mode Intercom · 安卓三模对讲终端
 
-**方案与电路设计** · [主页故事](https://leoxsir.github.io/#15-intercom) · [所有项目](../)
+**方案与电路设计** · [主页故事](https://leoxsir.github.io/#15-intercom) · [所有项目](https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects)
 
 ## 把对讲机和耳机仓放在一起
 

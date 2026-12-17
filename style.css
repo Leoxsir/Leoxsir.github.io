@@ -71,3 +71,4 @@ h3{margin:0;font-size:17px}
 article[hidden]{display:none}
 h3 a{white-space:nowrap}
 @media(max-width:740px){.filters{gap:3px 12px}.filters button{font-size:14px}}
+.project-name{font-size:14px;line-height:1.5;margin-bottom:5px;color:var(--accent)}

@@ -1,6 +1,6 @@
-# X-Robot 头部主板
+# X-Robot Head Board · X-Robot 头部主板
 
-**多版设计复核** · [主页故事](https://leoxsir.github.io/#09-x-robot) · [所有项目](../)
+**多版设计复核** · [主页故事](https://leoxsir.github.io/#09-x-robot) · [所有项目](https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects)
 
 ## 给机器人的眼睛和耳朵做一块板
 

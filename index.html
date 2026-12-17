@@ -6,7 +6,7 @@
 <title>李翔 Leo · 嵌入式全栈工程师</title>
 <meta name="description" content="李翔 Leo，嵌入式全栈工程师。AI 智能硬件、机器人、医疗器械与工业监测项目经历。">
 <link rel="icon" href="assets/mark.svg">
-<link rel="stylesheet" href="style.css?v=projects1">
+<link rel="stylesheet" href="style.css?v=projects2">
 </head>
 <body id="home">
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
@@ -44,19 +44,23 @@
 <p data-en="I’m building a robotic head that turns to follow a face. One detail I’ve been working on is what happens when someone cuts in mid-sentence. I have to stop the mouth movement and clear the audio queue so the rest of the old reply doesn’t spill into the next conversation turn.">我在给机器人做一套能跟着人脸转头、移动双眼的控制系统。聊起天来，还有个细节特别有意思。人一插话，机器人就得停下嘴部动作，清掉排队等着播放的语音。否则，上一句没说完的话就会跑到下一轮对话里。</p>
 </article>
 <article data-group="1" id="11-companion">
-<h3><span data-en="What happens after the wake word?">喊一声之后，机器人在忙什么？</span> <a href="https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects/11-companion" aria-label="GitHub · 11-companion">GitHub ↗</a></h3>
+<div class="project-name" data-en="ESP32 Companion Robot">ESP32 陪伴机器人 · ESP32 Companion Robot</div>
+<h3><span data-en="What happens after the wake word?">喊一声之后，机器人在忙什么？</span> <a href="https://github.com/Leoxsir/ESP32-Companion-Robot" aria-label="GitHub · ESP32 Companion Robot">GitHub ↗</a></h3>
 <p data-en="Detecting a wake word is just the start. The ESP32 handles local listening and audio while the server manages the conversation. Comparing the two sides helps separate a missed wake word from a delayed upload or late playback.">听见唤醒词只是第一步。ESP32 负责在本地听声音、收发音频，服务端接手后面的会话。调试时，我把两端的记录放在一起看，先分清是没听见、没传过去，还是回答还没播出来。</p>
 </article>
 <article data-group="1" id="09-x-robot">
-<h3><span data-en="A board for a robot’s eyes and ears">给机器人的眼睛和耳朵做一块板</span> <a href="https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects/09-x-robot" aria-label="GitHub · 09-x-robot">GitHub ↗</a></h3>
+<div class="project-name" data-en="X-Robot Head Board">X-Robot 头部主板 · X-Robot Head Board</div>
+<h3><span data-en="A board for a robot’s eyes and ears">给机器人的眼睛和耳朵做一块板</span> <a href="https://github.com/Leoxsir/X-Robot-Head-Board" aria-label="GitHub · X-Robot Head Board">GitHub ↗</a></h3>
 <p data-en="Fitting the camera, microphones, display and motion sensor into one head took several board revisions. The power design changed along the way, so I match measurements to their board revision before looking at camera and audio behavior.">摄像头、麦克风、屏幕和姿态传感器都要挤进机器人头部。翻旧测量记录时，我发现几版板子的供电方案变过。现在我先把每条记录对应到具体板次，再逐项检查相机和音频。</p>
 </article>
 <article data-group="1" id="10-ros2">
-<h3><span data-en="How does another app talk to a reception robot?">前台机器人要怎么接进别人的系统？</span> <a href="https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects/10-ros2" aria-label="GitHub · 10-ros2">GitHub ↗</a></h3>
-<p data-en="I wrote the Lingze integration notes around two questions. Which topic tells me what the robot is doing? Which service do I call to request an action? That became a guide to the nodes and their responsibilities.">做灵泽的二次开发文档时，我换了个角度看机器人。假如我只想知道它现在在做什么，该订阅哪个话题？想让它做件事，又该调用哪个服务？我按这些问题整理了节点和接口。</p>
+<div class="project-name" data-en="Robot Head ROS 2">机器人头 ROS 2 · Robot Head ROS 2</div>
+<h3><span data-en="How does an app talk to a robotic head?">怎么让应用和机器人头说上话？</span> <a href="https://github.com/Leoxsir/Robot-Head-ROS2" aria-label="GitHub · Robot Head ROS 2">GitHub ↗</a></h3>
+<p data-en="I organized the robot head’s ROS 2 integration guide around two questions. Which topic tells me what the robot is doing? Which service do I call to request an action? That became a guide to the nodes and their responsibilities.">整理机器人头的 ROS 2 接口时，我先从应用开发者的角度想了两个问题。假如我只想知道它现在在做什么，该订阅哪个话题？想让它做件事，又该调用哪个服务？我按这些问题整理了节点和接口。</p>
 </article>
 <article data-group="2" id="03-resistance">
-<h3><span data-en="Can six channels agree on one resistor?">六路电阻，怎么让它们读得一样准？</span> <a href="https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects/03-resistance" aria-label="GitHub · 03-resistance">GitHub ↗</a></h3>
+<div class="project-name" data-en="ESP32-S3 Resistance Meter">六路电阻采集 · ESP32-S3 Resistance Meter</div>
+<h3><span data-en="Can six channels agree on one resistor?">六路电阻，怎么让它们读得一样准？</span> <a href="https://github.com/Leoxsir/ESP32-S3-Resistance-Meter" aria-label="GitHub · ESP32-S3 Resistance Meter">GitHub ↗</a></h3>
 <p data-en="I trimmed an eight-channel design down to six inputs and left off the IMU and SD card. The board is assembled. Next I want to move one reference resistor across all six inputs and compare the readings.">这块板最初想做八路，后来我把它精简成六路，也拿掉了 IMU 和存储卡。板子已经焊好，接下来我想拿同一颗标准电阻轮流接六个通道，看它们各自偏了多少。</p>
 </article>
 <article data-group="2">
@@ -64,7 +68,8 @@
 <p data-en="The sound of a leak reaches each sensor at a slightly different time. I recorded eight channels simultaneously with an FPGA, filtered out the background noise and used those tiny timing differences to locate the leak. Calibrating the speed of sound brought the error down from 10 cm to 3 cm.">同一次泄漏发出的声音，传到不同传感器的时间会差一点点。我用 FPGA 同时记录 8 路信号，滤掉现场噪声，再用这点时间差反推泄漏位置。把声速校准后，定位误差从 10 厘米降到了 3 厘米。</p>
 </article>
 <article data-group="2" id="04-vpx">
-<h3><span data-en="Splitting 256 inputs across four boards">把 256 路信号分给四张板</span> <a href="https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects/04-vpx" aria-label="GitHub · 04-vpx">GitHub ↗</a></h3>
+<div class="project-name" data-en="VPX 256-Channel Data Acquisition">VPX 采集架构 · VPX 256-Channel Data Acquisition</div>
+<h3><span data-en="Splitting 256 inputs across four boards">把 256 路信号分给四张板</span> <a href="https://github.com/Leoxsir/VPX-256-Channel-DAQ" aria-label="GitHub · VPX 256-Channel Data Acquisition">GitHub ↗</a></h3>
 <p data-en="I split 256 inputs across four 64-channel boards and traced each pair of acquisition chips back to the FPGA. The architecture is on paper. Whether all four boards sample in sync still needs a hardware test.">一口气看 256 路信号很容易把编号弄乱。我先把它拆成四张 64 路采集板，再沿着每张板上的两颗采集芯片往 FPGA 追。现在有了架构草图，四张板能不能对齐到同一个采样时刻，还要上板验证。</p>
 </article>
 <article data-group="2">
@@ -76,19 +81,23 @@
 <p data-en="With several tanks on site, the first question after an alert is which one needs attention. I built a WeChat Mini Program that shows location and past readings together. The system handled over 20,000 messages a day and responded to alarms in under a second.">现场有好几个储罐，收到报警后，最先想知道的是哪个罐出了问题。我做了个微信小程序，把位置和历史曲线放在一起。设备每天发来两万多条消息，报警推送的响应时间不到一秒。</p>
 </article>
 <article data-group="3" id="08-p4">
-<h3><span data-en="Both Ethernet links are up. Where are the packets?">两个网口都亮了，数据去哪了？</span> <a href="https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects/08-p4" aria-label="GitHub · 08-p4">GitHub ↗</a></h3>
+<div class="project-name" data-en="ESP32-P4 Ethernet and CAN">ESP32-P4 双网口与 CAN · ESP32-P4 Ethernet and CAN</div>
+<h3><span data-en="Both Ethernet links are up. Where are the packets?">两个网口都亮了，数据去哪了？</span> <a href="https://github.com/Leoxsir/ESP32-P4-Ethernet-CAN" aria-label="GitHub · ESP32-P4 Ethernet and CAN">GitHub ↗</a></h3>
 <p data-en="Both Ethernet ports showed 100 Mbps on the PC. That left a different question open. Did frames from the ESP32-P4 reach the switch over RMII? I split the intermittent resets into a separate watchdog test.">电脑上两个网口都显示 100M，可这只说明外面的线连通了。我还得沿着 ESP32-P4 和交换芯片之间的 RMII 接口，确认数据有没有真正送进去。板子偶尔还会复位，我把这个问题单独拿出来测。</p>
 </article>
 <article data-group="3" id="14-lora">
-<h3><span data-en="Tracing 110 parts back to the schematic">给 LoRa 网关上 110 个器件找出处</span> <a href="https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects/14-lora" aria-label="GitHub · 14-lora">GitHub ↗</a></h3>
+<div class="project-name" data-en="LoRa Gateway">LoRa 网关 · LoRa Gateway</div>
+<h3><span data-en="Tracing 110 parts back to the schematic">给 LoRa 网关上 110 个器件找出处</span> <a href="https://github.com/Leoxsir/LoRa-Gateway" aria-label="GitHub · LoRa Gateway">GitHub ↗</a></h3>
 <p data-en="While comparing a LoRa gateway PCB against its schematic, I found 110 components whose source groups were missing from the available sheets. Before moving any parts, I need to know whether the problem is in the board or the drawing set.">对照 LoRa 网关的原理图和 PCB 时，我发现有 110 个器件在现有图纸里找不到对应的来源分组。它们未必放错了，也可能只是缺了几页图。先把这两种情况分清楚，才知道哪里真的要改。</p>
 </article>
 <article data-group="3" id="15-intercom">
-<h3><span data-en="A walkie-talkie with an earbud case">把对讲机和耳机仓放在一起</span> <a href="https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects/15-intercom" aria-label="GitHub · 15-intercom">GitHub ↗</a></h3>
+<div class="project-name" data-en="Android Tri-Mode Intercom">安卓三模对讲终端 · Android Tri-Mode Intercom</div>
+<h3><span data-en="A walkie-talkie with an earbud case">把对讲机和耳机仓放在一起</span> <a href="https://github.com/Leoxsir/Android-Tri-Mode-Intercom" aria-label="GitHub · Android Tri-Mode Intercom">GitHub ↗</a></h3>
 <p data-en="A screen, front camera, radio and earbud case share a handheld enclosure and power supply. I compared two Android modules, kept the UI and push-to-talk over cellular on Android, and mapped out peripheral control separately. The six-sheet design still awaits a prototype call test.">在这款手持终端里，屏幕、前摄、对讲模块和耳机仓要共用有限的空间和电源。我比较了两款安卓模块，把界面和公网对讲留给安卓端，再单独梳理外设控制。现在画到了六页电路，实机通话还得等样机。</p>
 </article>
 <article data-group="3" id="12-tbox">
-<h3><span data-en="What if the memory card is missing?">拔掉存储卡，车上的盒子还能工作吗？</span> <a href="https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects/12-tbox" aria-label="GitHub · 12-tbox">GitHub ↗</a></h3>
+<div class="project-name" data-en="Automotive T-Box">车载 T-BOX · Automotive T-Box</div>
+<h3><span data-en="What if the memory card is missing?">拔掉存储卡，车上的盒子还能工作吗？</span> <a href="https://github.com/Leoxsir/Automotive-TBOX" aria-label="GitHub · Automotive T-Box">GitHub ↗</a></h3>
 <p data-en="While debugging a vehicle T-BOX, I ran into memory cards that sometimes failed to initialize. I separated local storage from reporting so the box can keep reading CAN data and sending it over 4G even with no card installed.">调试车载 T-BOX 时，存储卡有时初始化失败。我把本地存储和数据上报分开处理，目标是让盒子在没插卡时也能继续从车上读 CAN 数据，通过 4G 发回来。</p>
 </article>
 <article data-group="3">
@@ -104,7 +113,8 @@
 <p data-en="Every new sensor sends me back and forth between the ESP32 datasheet, pin tables and code. I built a tool that looks through those alongside my debug logs and helps check the wiring. When two signals need the same pin, I make the call.">给 ESP32 接一颗新传感器，我总要在芯片手册、引脚表和代码之间来回翻。于是我把这些资料和调试日志放到一起，做了个能帮我查资料、核对接线的助手。碰到需要拍板的地方，比如两路信号抢同一个引脚，就停下来让我选。</p>
 </article>
 <article data-group="4" id="13-tq3506">
-<h3><span data-en="Does the old test bench still fit the new board?">主板改版后，旧测试台还能用吗？</span> <a href="https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects/13-tq3506" aria-label="GitHub · 13-tq3506">GitHub ↗</a></h3>
+<div class="project-name" data-en="TQ3506 Board Tester">TQ3506 多接口主板 · TQ3506 Board Tester</div>
+<h3><span data-en="Does the old test bench still fit the new board?">主板改版后，旧测试台还能用吗？</span> <a href="https://github.com/Leoxsir/TQ3506-Board-Tester" aria-label="GitHub · TQ3506 Board Tester">GitHub ↗</a></h3>
 <p data-en="A Windows workstation runs the tests and a Linux service handles the board. After a revision, I had to map the tests back to the schematic, especially around power and USB. A pass on the old board only tells me about that revision.">我用 Windows 电脑跑测试，Linux 板端负责实际操作。主板改过一版以后，原来能跑完的测试也得重新对照图纸。尤其是供电和 USB，旧报告里打过勾的地方，新板上还得再看一遍。</p>
 </article>
 </section>

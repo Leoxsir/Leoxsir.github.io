@@ -1,6 +1,6 @@
-# 车载 T-BOX
+# Automotive T-Box · 车载 T-BOX
 
-**台架联调** · [主页故事](https://leoxsir.github.io/#12-tbox) · [所有项目](../)
+**台架联调** · [主页故事](https://leoxsir.github.io/#12-tbox) · [所有项目](https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects)
 
 ## 拔掉存储卡，车上的盒子还能工作吗？
 

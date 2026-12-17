@@ -1,6 +1,6 @@
-# TQ3506 多接口主板
+# TQ3506 Board Tester · TQ3506 多接口主板
 
-**测试台与改版复核** · [主页故事](https://leoxsir.github.io/#13-tq3506) · [所有项目](../)
+**测试台与改版复核** · [主页故事](https://leoxsir.github.io/#13-tq3506) · [所有项目](https://github.com/Leoxsir/Leoxsir.github.io/tree/main/projects)
 
 ## 主板改版后，旧测试台还能用吗？
 
