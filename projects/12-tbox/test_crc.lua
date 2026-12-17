@@ -1,0 +1,6 @@
+local crc = require("crc")
+assert(crc.crc8("123456789") == 0xf4)
+assert(crc.crc32("123456789") == 0xcbf43926)
+assert(crc.crc32("6789", crc.crc32("12345")) == crc.crc32("123456789"))
+assert(crc.crc32("") == 0)
+print("CRC checks passed")
